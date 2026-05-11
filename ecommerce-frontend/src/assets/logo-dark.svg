@@ -1,0 +1,14 @@
+<svg width="180" height="48" viewBox="0 0 180 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="48" height="48" rx="14" fill="url(#cartifyMarkDark)"/>
+  <path d="M14 15.5H18.1L20.9 29.4C21.15 30.65 22.25 31.55 23.53 31.55H34.35C35.55 31.55 36.61 30.76 36.95 29.6L39.05 22.35H21.22" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M25 37.2C25.88 37.2 26.6 36.48 26.6 35.6C26.6 34.72 25.88 34 25 34C24.12 34 23.4 34.72 23.4 35.6C23.4 36.48 24.12 37.2 25 37.2Z" fill="white"/>
+  <path d="M34 37.2C34.88 37.2 35.6 36.48 35.6 35.6C35.6 34.72 34.88 34 34 34C33.12 34 32.4 34.72 32.4 35.6C32.4 36.48 33.12 37.2 34 37.2Z" fill="white"/>
+  <text x="60" y="31" fill="white" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="900" letter-spacing="1">CARTIFY</text>
+  <defs>
+    <linearGradient id="cartifyMarkDark" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#818CF8"/>
+      <stop offset="0.55" stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+</svg>
